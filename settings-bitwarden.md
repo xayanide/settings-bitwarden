@@ -18,7 +18,7 @@ There will be no autofill suggestions from the extension/service itself, however
 
 ## FAQ
 
-### Why turn off autofill and prompt smart features? They're supposed to make our lives convenient!
+### Why turn off autofill and prompt smart features? They're supposed to make our lives convenient
 
 Autofills are notorious for being "hit or miss." Sometimes the "Fill" prompt appears then sometimes it doesn't, there are race conditions too, wherein sometimes I had that floating uncertainty if I had the password added or updated from the prompt or not unless I check it so imo it's best to not rely on them at all and instead copy and paste them manually so you 100% know what you did.
 
