@@ -12,7 +12,7 @@ Bitwarden 2026.3.0
 
 ## Disclaimer
 
-With these settings, advice ko lang is you have to very aware on manually adding and updating passwords with this. Makes Bitwarden slightly independent from the browser and the device.
+With these settings, advice ko lang is you have to very aware on manually adding and updating passwords with this. Makes Bitwarden isolated and slightly independent from the browser and the device.
 
 There will be no autofill suggestions from the extension/service itself, however you can autofill using the context menu of the extension on PC.
 
